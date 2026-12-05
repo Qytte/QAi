@@ -1,0 +1,71 @@
+dataset_id,dataset,folder,level,test_files,original_bytes,zstd_same_level_bytes,qai_stream_bytes,qai_profile_bytes,qai_net_bytes,qai_reduction_pct,qai_vs_zstd_pct,qai_method_wins
+01,"User Conversations",01_short_chat,3,6,11981,4225,4345,0,4345,63.73,-2.84,qswift:6
+01,"User Conversations",02_support_thread,3,6,115052,11305,11350,0,11350,90.13,-0.4,qswift:6
+01,"User Conversations",03_chat_export,3,6,2097341,151422,150362,0,150362,92.83,0.7,qswift:6
+01,"User Conversations",04_conversation_archive,3,6,15459295,1005035,994294,0,994294,93.57,1.07,qswift:6
+01,"User Conversations",05_chat_transcript,3,6,1961350,187390,182545,0,182545,90.69,2.59,qnum:6
+01,"User Conversations",01_short_chat,19,6,11981,4057,4177,0,4177,65.14,-2.96,qnum:6
+01,"User Conversations",02_support_thread,19,6,115052,9913,10015,0,10015,91.3,-1.03,qnum:6
+01,"User Conversations",03_chat_export,19,6,2097341,100662,100794,0,100794,95.19,-0.13,qnum:6
+01,"User Conversations",04_conversation_archive,19,6,15459295,595519,564943,4198,569141,96.32,4.43,qnumProfile:6
+01,"User Conversations",05_chat_transcript,19,6,1961350,115129,107219,4198,111417,94.32,3.22,qnumProfile:6
+02,"Prompts & Responses",01_single_prompt,3,6,7799,3203,3323,0,3323,57.39,-3.75,qswift:6
+02,"Prompts & Responses",02_prompt_and_answer,3,6,81465,12906,13026,0,13026,84.01,-0.93,qswift:6
+02,"Prompts & Responses",03_prompt_templates,3,6,896512,108888,103631,0,103631,88.44,4.83,qnum:6
+02,"Prompts & Responses",04_inference_outputs,3,6,6625552,748800,729121,0,729121,89,2.63,qnum:6
+02,"Prompts & Responses",05_long_context,3,6,3120000,319164,319296,0,319296,89.77,-0.04,qswift:6
+02,"Prompts & Responses",01_single_prompt,19,6,7799,3085,3205,0,3205,58.9,-3.89,qnum:6
+02,"Prompts & Responses",02_prompt_and_answer,19,6,81465,10883,11003,0,11003,86.49,-1.1,qnum:6
+02,"Prompts & Responses",03_prompt_templates,19,6,896512,64755,61932,0,61932,93.09,4.36,qnum:6
+02,"Prompts & Responses",04_inference_outputs,19,6,6625552,355755,340006,0,340006,94.87,4.43,qnum:6
+02,"Prompts & Responses",05_long_context,19,6,3120000,154894,155026,0,155026,95.03,-0.09,"qnum:5 qstream:1"
+03,"API Logs",01_api_event,3,6,1981,1336,1456,0,1456,26.5,-8.98,qswift:6
+03,"API Logs",02_api_requests,3,6,1561415,254587,240536,4740,245276,84.29,3.66,qstream:6
+03,"API Logs",03_api_traces,3,6,9613928,1033672,1000593,0,1000593,89.59,3.2,qnum:6
+03,"API Logs",04_structured_server,3,6,21984921,1560472,1168228,5560,1173788,94.66,24.78,qnumProfile:6
+03,"API Logs",05_api_event,3,6,1068,940,1060,0,1060,0.75,-12.77,qswift:6
+03,"API Logs",01_api_event,19,6,1981,1289,1409,0,1409,28.87,-9.31,qnum:6
+03,"API Logs",02_api_requests,19,6,1561415,189493,189625,0,189625,87.86,-0.07,qnum:6
+03,"API Logs",03_api_traces,19,6,9613928,670939,661696,4740,666436,93.07,0.67,qstream:6
+03,"API Logs",04_structured_server,19,6,21984921,1005180,760559,0,760559,96.54,24.34,qnum:6
+03,"API Logs",05_api_event,19,6,1068,920,1040,0,1040,2.62,-13.04,qnum:6
+04,"Preferences & Settings",01_user_settings,3,6,1399,1036,1156,0,1156,17.37,-11.58,qswift:6
+04,"Preferences & Settings",02_account_preferences,3,6,31996,5798,5428,0,5428,83.04,6.38,qswift:6
+04,"Preferences & Settings",03_settings_export,3,6,1326449,85562,85694,0,85694,93.54,-0.15,qswift:6
+04,"Preferences & Settings",04_feature_flags,3,6,4666823,611691,350345,0,350345,92.49,42.73,qnum:6
+04,"Preferences & Settings",05_settings_rows,3,6,3110846,411674,274229,7509,281738,90.94,31.56,"qnumProfile:4 qnum:2"
+04,"Preferences & Settings",01_user_settings,19,6,1399,1000,1120,0,1120,19.94,-12,qnum:6
+04,"Preferences & Settings",02_account_preferences,19,6,31996,4784,4904,0,4904,84.67,-2.51,qnum:6
+04,"Preferences & Settings",03_settings_export,19,6,1326449,46603,46735,0,46735,96.48,-0.28,qnum:6
+04,"Preferences & Settings",04_feature_flags,19,6,4666823,461036,285111,0,285111,93.89,38.16,qnum:6
+04,"Preferences & Settings",05_settings_rows,19,6,3110846,284260,182842,0,182842,94.12,35.68,qnum:6
+05,"Tool Calls & Results",01_tool_call,3,6,6824,2761,2881,0,2881,57.78,-4.35,qswift:6
+05,"Tool Calls & Results",02_agent_trace,3,6,484572,41724,32113,3383,35496,92.67,14.93,qnumProfile:6
+05,"Tool Calls & Results",03_tool_calls,3,6,2699049,258819,215360,3383,218743,91.9,15.48,qnumProfile:6
+05,"Tool Calls & Results",04_agent_sessions,3,6,11405371,1086618,931175,3383,934558,91.81,13.99,qnumProfile:6
+05,"Tool Calls & Results",05_tool_result,3,6,1050,926,1046,0,1046,0.38,-12.96,qswift:6
+05,"Tool Calls & Results",01_tool_call,19,6,6824,2697,2817,0,2817,58.72,-4.45,qnum:6
+05,"Tool Calls & Results",02_agent_trace,19,6,484572,26629,18569,3383,21952,95.47,17.56,qnumProfile:6
+05,"Tool Calls & Results",03_tool_calls,19,6,2699049,141178,113915,3383,117298,95.65,16.91,qnumProfile:6
+05,"Tool Calls & Results",04_agent_sessions,19,6,11405371,540169,473566,3383,476949,95.82,11.7,qnumProfile:6
+05,"Tool Calls & Results",05_tool_result,19,6,1050,891,1011,0,1011,3.71,-13.47,qnum:6
+06,"Conversation Metadata",01_metadata,3,6,1452,1004,1124,0,1124,22.59,-11.95,qswift:6
+06,"Conversation Metadata",02_metadata_export,3,6,1439956,212040,157510,0,157510,89.06,25.72,qnum:6
+06,"Conversation Metadata",03_metadata_table,3,6,7386296,2039835,1612400,0,1612400,78.17,20.95,qnum:6
+06,"Conversation Metadata",04_metadata_dump,3,6,5505738,900616,708727,0,708727,87.13,21.31,qnum:6
+06,"Conversation Metadata",05_metadata_large,3,6,12552760,1683905,1289151,0,1289151,89.73,23.44,qnum:6
+06,"Conversation Metadata",01_metadata,19,6,1452,970,1090,0,1090,24.93,-12.37,qnum:6
+06,"Conversation Metadata",02_metadata_export,19,6,1439956,150658,129222,0,129222,91.03,14.23,qnum:6
+06,"Conversation Metadata",03_metadata_table,19,6,7386296,1619629,1259000,0,1259000,82.95,22.27,qnum:6
+06,"Conversation Metadata",04_metadata_dump,19,6,5505738,686596,581271,0,581271,89.44,15.34,qnum:6
+06,"Conversation Metadata",05_metadata_large,19,6,12552760,1107327,914245,0,914245,92.72,17.44,qnum:6
+07,"Usage & Billing",01_usage_event,3,6,1506,1103,1223,0,1223,18.79,-10.88,qswift:6
+07,"Usage & Billing",02_daily_usage,3,6,1202836,102925,41778,3386,45164,96.25,56.12,qnumProfile:6
+07,"Usage & Billing",03_monthly_billing,3,6,10875759,2188048,746458,3386,749844,93.11,65.73,qnumProfile:6
+07,"Usage & Billing",04_billing_events,3,6,10218592,866840,381762,3386,385148,96.23,55.57,qnumProfile:6
+07,"Usage & Billing",05_invoices,3,6,7392600,442547,126079,0,126079,98.29,71.51,qnum:6
+07,"Usage & Billing",01_usage_event,19,6,1506,1069,1189,0,1189,21.05,-11.23,qnum:6
+07,"Usage & Billing",02_daily_usage,19,6,1202836,73409,35376,0,35376,97.06,51.81,qnum:6
+07,"Usage & Billing",03_monthly_billing,19,6,10875759,1648725,634592,0,634592,94.17,61.51,qnum:6
+07,"Usage & Billing",04_billing_events,19,6,10218592,604097,267346,0,267346,97.38,55.74,qnum:6
+07,"Usage & Billing",05_invoices,19,6,7392600,314616,117601,0,117601,98.41,62.62,qnum:6

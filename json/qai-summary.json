@@ -1,0 +1,1266 @@
+{
+ "generated": "2026-12-03T09:31:57.769Z",
+ "perFolder": 6,
+ "trainPerFolder": 6,
+ "labels": {
+  "qswift": "QSwift Turbo",
+  "qstream": "QStream (Zstandard)",
+  "qstreamQSwift": "QStream for QSwift",
+  "qnum": "QNum",
+  "qnumProfile": "QNum + QStream"
+ },
+ "datasets": [
+  {
+   "id": "01",
+   "label": "User Conversations",
+   "testFiles": 30,
+   "trainFiles": 30,
+   "filesInUpload": 500,
+   "original": 19645019,
+   "baselines": {
+    "gzip-9": 1074561,
+    "zstd-3": 1359377,
+    "zstd-19": 825280,
+    "brotli-11": 804941
+   },
+   "profileBytes": {
+    "zstd": 5920,
+    "qswift": 5922,
+    "qnum": 4198
+   },
+   "levels": {
+    "3": {
+     "candidates": {
+      "qswift": {
+       "bytes": 1347873,
+       "profileBytes": 0,
+       "net": 1347873
+      },
+      "qstream": {
+       "bytes": 1348645,
+       "profileBytes": 5920,
+       "net": 1354565
+      },
+      "qstreamQSwift": {
+       "bytes": 1341561,
+       "profileBytes": 5922,
+       "net": 1347483
+      },
+      "qnum": {
+       "bytes": 1354888,
+       "profileBytes": 0,
+       "net": 1354888
+      },
+      "qnumProfile": {
+       "bytes": 1344711,
+       "profileBytes": 4198,
+       "net": 1348909
+      }
+     },
+     "qai": {
+      "bytes": 1332800,
+      "profileBytes": 4198,
+      "net": 1336998,
+      "wins": {
+       "qnumProfile": 22,
+       "qswift": 8
+      },
+      "selections": {
+       "short_chat_051.json": "qnumProfile",
+       "short_chat_059.json": "qnumProfile",
+       "short_chat_067.json": "qnumProfile",
+       "short_chat_075.json": "qnumProfile",
+       "short_chat_083.json": "qnumProfile",
+       "short_chat_091.json": "qnumProfile",
+       "support_thread_051.json": "qnumProfile",
+       "support_thread_059.json": "qnumProfile",
+       "support_thread_067.json": "qnumProfile",
+       "support_thread_075.json": "qnumProfile",
+       "support_thread_083.json": "qnumProfile",
+       "support_thread_091.json": "qnumProfile",
+       "chat_export_051.jsonl": "qswift",
+       "chat_export_059.jsonl": "qswift",
+       "chat_export_067.jsonl": "qswift",
+       "chat_export_075.jsonl": "qswift",
+       "chat_export_083.jsonl": "qswift",
+       "chat_export_091.jsonl": "qswift",
+       "conversation_archive_051.jsonl": "qnumProfile",
+       "conversation_archive_059.jsonl": "qnumProfile",
+       "conversation_archive_067.jsonl": "qnumProfile",
+       "conversation_archive_075.jsonl": "qswift",
+       "conversation_archive_083.jsonl": "qnumProfile",
+       "conversation_archive_091.jsonl": "qswift",
+       "chat_transcript_051.txt": "qnumProfile",
+       "chat_transcript_059.txt": "qnumProfile",
+       "chat_transcript_067.txt": "qnumProfile",
+       "chat_transcript_075.txt": "qnumProfile",
+       "chat_transcript_083.txt": "qnumProfile",
+       "chat_transcript_091.txt": "qnumProfile"
+      },
+      "profiles": [
+       "qnum"
+      ],
+      "subsetSearch": true,
+      "fellBackToProfileFree": false
+     },
+     "reductionPct": 93.19,
+     "vsZstdPct": 1.65,
+     "vsBrotli11Pct": -66.1,
+     "vsGzip9Pct": -24.42,
+     "bestSingleProduct": {
+      "key": "qstreamQSwift",
+      "net": 1347483
+     }
+    },
+    "19": {
+     "candidates": {
+      "qstream": {
+       "bytes": 810193,
+       "profileBytes": 5920,
+       "net": 816113
+      },
+      "qnum": {
+       "bytes": 796151,
+       "profileBytes": 0,
+       "net": 796151
+      },
+      "qnumProfile": {
+       "bytes": 781889,
+       "profileBytes": 4198,
+       "net": 786087
+      }
+     },
+     "qai": {
+      "bytes": 781889,
+      "profileBytes": 4198,
+      "net": 786087,
+      "wins": {
+       "qnumProfile": 24,
+       "qnum": 6
+      },
+      "selections": {
+       "short_chat_051.json": "qnumProfile",
+       "short_chat_059.json": "qnumProfile",
+       "short_chat_067.json": "qnumProfile",
+       "short_chat_075.json": "qnumProfile",
+       "short_chat_083.json": "qnumProfile",
+       "short_chat_091.json": "qnumProfile",
+       "support_thread_051.json": "qnumProfile",
+       "support_thread_059.json": "qnumProfile",
+       "support_thread_067.json": "qnumProfile",
+       "support_thread_075.json": "qnumProfile",
+       "support_thread_083.json": "qnumProfile",
+       "support_thread_091.json": "qnumProfile",
+       "chat_export_051.jsonl": "qnum",
+       "chat_export_059.jsonl": "qnum",
+       "chat_export_067.jsonl": "qnum",
+       "chat_export_075.jsonl": "qnum",
+       "chat_export_083.jsonl": "qnum",
+       "chat_export_091.jsonl": "qnum",
+       "conversation_archive_051.jsonl": "qnumProfile",
+       "conversation_archive_059.jsonl": "qnumProfile",
+       "conversation_archive_067.jsonl": "qnumProfile",
+       "conversation_archive_075.jsonl": "qnumProfile",
+       "conversation_archive_083.jsonl": "qnumProfile",
+       "conversation_archive_091.jsonl": "qnumProfile",
+       "chat_transcript_051.txt": "qnumProfile",
+       "chat_transcript_059.txt": "qnumProfile",
+       "chat_transcript_067.txt": "qnumProfile",
+       "chat_transcript_075.txt": "qnumProfile",
+       "chat_transcript_083.txt": "qnumProfile",
+       "chat_transcript_091.txt": "qnumProfile"
+      },
+      "profiles": [
+       "qnum"
+      ],
+      "subsetSearch": true,
+      "fellBackToProfileFree": false
+     },
+     "reductionPct": 96,
+     "vsZstdPct": 4.75,
+     "vsBrotli11Pct": 2.34,
+     "vsGzip9Pct": 26.85,
+     "bestSingleProduct": {
+      "key": "qnumProfile",
+      "net": 786087
+     }
+    }
+   }
+  },
+  {
+   "id": "02",
+   "label": "Prompts & Responses",
+   "testFiles": 30,
+   "trainFiles": 30,
+   "filesInUpload": 500,
+   "original": 10731328,
+   "baselines": {
+    "gzip-9": 805285,
+    "zstd-3": 1192961,
+    "zstd-19": 589372,
+    "brotli-11": 585700
+   },
+   "profileBytes": {
+    "zstd": 2294,
+    "qswift": 2297,
+    "qnum": 1394
+   },
+   "levels": {
+    "3": {
+     "candidates": {
+      "qswift": {
+       "bytes": 1193597,
+       "profileBytes": 0,
+       "net": 1193597
+      },
+      "qstream": {
+       "bytes": 1192233,
+       "profileBytes": 2294,
+       "net": 1194527
+      },
+      "qstreamQSwift": {
+       "bytes": 1192737,
+       "profileBytes": 2297,
+       "net": 1195034
+      },
+      "qnum": {
+       "bytes": 1168397,
+       "profileBytes": 0,
+       "net": 1168397
+      },
+      "qnumProfile": {
+       "bytes": 1168230,
+       "profileBytes": 1394,
+       "net": 1169624
+      }
+     },
+     "qai": {
+      "bytes": 1168397,
+      "profileBytes": 0,
+      "net": 1168397,
+      "wins": {
+       "qswift": 18,
+       "qnum": 12
+      },
+      "selections": {
+       "01_single_prompt_051.txt": "qswift",
+       "01_single_prompt_059.txt": "qswift",
+       "01_single_prompt_067.txt": "qswift",
+       "01_single_prompt_075.txt": "qswift",
+       "01_single_prompt_083.txt": "qswift",
+       "01_single_prompt_091.txt": "qswift",
+       "02_prompt_and_answer_051.json": "qswift",
+       "02_prompt_and_answer_059.json": "qswift",
+       "02_prompt_and_answer_067.json": "qswift",
+       "02_prompt_and_answer_075.json": "qswift",
+       "02_prompt_and_answer_083.json": "qswift",
+       "02_prompt_and_answer_091.json": "qswift",
+       "03_prompt_templates_051.jsonl": "qnum",
+       "03_prompt_templates_059.jsonl": "qnum",
+       "03_prompt_templates_067.jsonl": "qnum",
+       "03_prompt_templates_075.jsonl": "qnum",
+       "03_prompt_templates_083.jsonl": "qnum",
+       "03_prompt_templates_091.jsonl": "qnum",
+       "04_inference_outputs_051.jsonl": "qnum",
+       "04_inference_outputs_059.jsonl": "qnum",
+       "04_inference_outputs_067.jsonl": "qnum",
+       "04_inference_outputs_075.jsonl": "qnum",
+       "04_inference_outputs_083.jsonl": "qnum",
+       "04_inference_outputs_091.jsonl": "qnum",
+       "05_long_context_051.txt": "qswift",
+       "05_long_context_059.txt": "qswift",
+       "05_long_context_067.txt": "qswift",
+       "05_long_context_075.txt": "qswift",
+       "05_long_context_083.txt": "qswift",
+       "05_long_context_091.txt": "qswift"
+      },
+      "profiles": [],
+      "subsetSearch": true,
+      "fellBackToProfileFree": true
+     },
+     "reductionPct": 89.11,
+     "vsZstdPct": 2.06,
+     "vsBrotli11Pct": -99.49,
+     "vsGzip9Pct": -45.09,
+     "bestSingleProduct": {
+      "key": "qnum",
+      "net": 1168397
+     }
+    },
+    "19": {
+     "candidates": {
+      "qstream": {
+       "bytes": 587718,
+       "profileBytes": 2294,
+       "net": 590012
+      },
+      "qnum": {
+       "bytes": 571172,
+       "profileBytes": 0,
+       "net": 571172
+      },
+      "qnumProfile": {
+       "bytes": 571010,
+       "profileBytes": 1394,
+       "net": 572404
+      }
+     },
+     "qai": {
+      "bytes": 571172,
+      "profileBytes": 0,
+      "net": 571172,
+      "wins": {
+       "qnum": 29,
+       "qstream": 1
+      },
+      "selections": {
+       "01_single_prompt_051.txt": "qnum",
+       "01_single_prompt_059.txt": "qnum",
+       "01_single_prompt_067.txt": "qnum",
+       "01_single_prompt_075.txt": "qnum",
+       "01_single_prompt_083.txt": "qnum",
+       "01_single_prompt_091.txt": "qnum",
+       "02_prompt_and_answer_051.json": "qnum",
+       "02_prompt_and_answer_059.json": "qnum",
+       "02_prompt_and_answer_067.json": "qnum",
+       "02_prompt_and_answer_075.json": "qnum",
+       "02_prompt_and_answer_083.json": "qnum",
+       "02_prompt_and_answer_091.json": "qnum",
+       "03_prompt_templates_051.jsonl": "qnum",
+       "03_prompt_templates_059.jsonl": "qnum",
+       "03_prompt_templates_067.jsonl": "qnum",
+       "03_prompt_templates_075.jsonl": "qnum",
+       "03_prompt_templates_083.jsonl": "qnum",
+       "03_prompt_templates_091.jsonl": "qnum",
+       "04_inference_outputs_051.jsonl": "qnum",
+       "04_inference_outputs_059.jsonl": "qnum",
+       "04_inference_outputs_067.jsonl": "qnum",
+       "04_inference_outputs_075.jsonl": "qnum",
+       "04_inference_outputs_083.jsonl": "qnum",
+       "04_inference_outputs_091.jsonl": "qnum",
+       "05_long_context_051.txt": "qnum",
+       "05_long_context_059.txt": "qnum",
+       "05_long_context_067.txt": "qnum",
+       "05_long_context_075.txt": "qnum",
+       "05_long_context_083.txt": "qstream",
+       "05_long_context_091.txt": "qnum"
+      },
+      "profiles": [],
+      "subsetSearch": true,
+      "fellBackToProfileFree": true
+     },
+     "reductionPct": 94.68,
+     "vsZstdPct": 3.09,
+     "vsBrotli11Pct": 2.48,
+     "vsGzip9Pct": 29.07,
+     "bestSingleProduct": {
+      "key": "qnum",
+      "net": 571172
+     }
+    }
+   }
+  },
+  {
+   "id": "03",
+   "label": "API Logs",
+   "testFiles": 30,
+   "trainFiles": 30,
+   "filesInUpload": 500,
+   "original": 33163313,
+   "baselines": {
+    "gzip-9": 2382792,
+    "zstd-3": 2851007,
+    "zstd-19": 1867821,
+    "brotli-11": 1775308
+   },
+   "profileBytes": {
+    "zstd": 4740,
+    "qswift": 4743,
+    "qnum": 5560
+   },
+   "levels": {
+    "3": {
+     "candidates": {
+      "qswift": {
+       "bytes": 2628068,
+       "profileBytes": 0,
+       "net": 2628068
+      },
+      "qstream": {
+       "bytes": 2824317,
+       "profileBytes": 4740,
+       "net": 2829057
+      },
+      "qstreamQSwift": {
+       "bytes": 2610793,
+       "profileBytes": 4743,
+       "net": 2615536
+      },
+      "qnum": {
+       "bytes": 2501844,
+       "profileBytes": 0,
+       "net": 2501844
+      },
+      "qnumProfile": {
+       "bytes": 2417976,
+       "profileBytes": 5560,
+       "net": 2423536
+      }
+     },
+     "qai": {
+      "bytes": 2406769,
+      "profileBytes": 10300,
+      "net": 2417069,
+      "wins": {
+       "qstream": 15,
+       "qnumProfile": 12,
+       "qswift": 3
+      },
+      "selections": {
+       "01_api_event_051.json": "qstream",
+       "01_api_event_059.json": "qstream",
+       "01_api_event_067.json": "qstream",
+       "01_api_event_075.json": "qstream",
+       "01_api_event_083.json": "qstream",
+       "01_api_event_091.json": "qstream",
+       "02_api_requests_051.jsonl": "qstream",
+       "02_api_requests_059.jsonl": "qstream",
+       "02_api_requests_067.jsonl": "qstream",
+       "02_api_requests_075.jsonl": "qstream",
+       "02_api_requests_083.jsonl": "qstream",
+       "02_api_requests_091.jsonl": "qstream",
+       "03_api_traces_051.jsonl": "qnumProfile",
+       "03_api_traces_059.jsonl": "qnumProfile",
+       "03_api_traces_067.jsonl": "qnumProfile",
+       "03_api_traces_075.jsonl": "qnumProfile",
+       "03_api_traces_083.jsonl": "qnumProfile",
+       "03_api_traces_091.jsonl": "qnumProfile",
+       "04_structured_server_051.log": "qnumProfile",
+       "04_structured_server_059.log": "qnumProfile",
+       "04_structured_server_067.log": "qnumProfile",
+       "04_structured_server_075.log": "qnumProfile",
+       "04_structured_server_083.log": "qnumProfile",
+       "04_structured_server_091.log": "qnumProfile",
+       "05_api_event_051.protobuf": "qswift",
+       "05_api_event_059.protobuf": "qswift",
+       "05_api_event_067.protobuf": "qstream",
+       "05_api_event_075.protobuf": "qswift",
+       "05_api_event_083.protobuf": "qstream",
+       "05_api_event_091.protobuf": "qstream"
+      },
+      "profiles": [
+       "zstd",
+       "qnum"
+      ],
+      "subsetSearch": true,
+      "fellBackToProfileFree": false
+     },
+     "reductionPct": 92.71,
+     "vsZstdPct": 15.22,
+     "vsBrotli11Pct": -36.15,
+     "vsGzip9Pct": -1.44,
+     "bestSingleProduct": {
+      "key": "qnumProfile",
+      "net": 2423536
+     }
+    },
+    "19": {
+     "candidates": {
+      "qstream": {
+       "bytes": 1853469,
+       "profileBytes": 4740,
+       "net": 1858209
+      },
+      "qnum": {
+       "bytes": 1623704,
+       "profileBytes": 0,
+       "net": 1623704
+      },
+      "qnumProfile": {
+       "bytes": 1618961,
+       "profileBytes": 5560,
+       "net": 1624521
+      }
+     },
+     "qai": {
+      "bytes": 1614068,
+      "profileBytes": 4740,
+      "net": 1618808,
+      "wins": {
+       "qstream": 24,
+       "qnum": 6
+      },
+      "selections": {
+       "01_api_event_051.json": "qstream",
+       "01_api_event_059.json": "qstream",
+       "01_api_event_067.json": "qstream",
+       "01_api_event_075.json": "qstream",
+       "01_api_event_083.json": "qstream",
+       "01_api_event_091.json": "qstream",
+       "02_api_requests_051.jsonl": "qstream",
+       "02_api_requests_059.jsonl": "qstream",
+       "02_api_requests_067.jsonl": "qstream",
+       "02_api_requests_075.jsonl": "qstream",
+       "02_api_requests_083.jsonl": "qstream",
+       "02_api_requests_091.jsonl": "qstream",
+       "03_api_traces_051.jsonl": "qstream",
+       "03_api_traces_059.jsonl": "qstream",
+       "03_api_traces_067.jsonl": "qstream",
+       "03_api_traces_075.jsonl": "qstream",
+       "03_api_traces_083.jsonl": "qstream",
+       "03_api_traces_091.jsonl": "qstream",
+       "04_structured_server_051.log": "qnum",
+       "04_structured_server_059.log": "qnum",
+       "04_structured_server_067.log": "qnum",
+       "04_structured_server_075.log": "qnum",
+       "04_structured_server_083.log": "qnum",
+       "04_structured_server_091.log": "qnum",
+       "05_api_event_051.protobuf": "qstream",
+       "05_api_event_059.protobuf": "qstream",
+       "05_api_event_067.protobuf": "qstream",
+       "05_api_event_075.protobuf": "qstream",
+       "05_api_event_083.protobuf": "qstream",
+       "05_api_event_091.protobuf": "qstream"
+      },
+      "profiles": [
+       "zstd"
+      ],
+      "subsetSearch": true,
+      "fellBackToProfileFree": false
+     },
+     "reductionPct": 95.12,
+     "vsZstdPct": 13.33,
+     "vsBrotli11Pct": 8.82,
+     "vsGzip9Pct": 32.06,
+     "bestSingleProduct": {
+      "key": "qnum",
+      "net": 1623704
+     }
+    }
+   }
+  },
+  {
+   "id": "04",
+   "label": "Preferences & Settings",
+   "testFiles": 30,
+   "trainFiles": 30,
+   "filesInUpload": 500,
+   "original": 9137513,
+   "baselines": {
+    "gzip-9": 920871,
+    "zstd-3": 1115761,
+    "zstd-19": 797683,
+    "brotli-11": 765006
+   },
+   "profileBytes": {
+    "zstd": 7098,
+    "qswift": 7101,
+    "qnum": 7509
+   },
+   "levels": {
+    "3": {
+     "candidates": {
+      "qswift": {
+       "bytes": 813055,
+       "profileBytes": 0,
+       "net": 813055
+      },
+      "qstream": {
+       "bytes": 1115347,
+       "profileBytes": 7098,
+       "net": 1122445
+      },
+      "qstreamQSwift": {
+       "bytes": 812454,
+       "profileBytes": 7101,
+       "net": 819555
+      },
+      "qnum": {
+       "bytes": 740906,
+       "profileBytes": 0,
+       "net": 740906
+      },
+      "qnumProfile": {
+       "bytes": 717113,
+       "profileBytes": 7509,
+       "net": 724622
+      }
+     },
+     "qai": {
+      "bytes": 716623,
+      "profileBytes": 7509,
+      "net": 724132,
+      "wins": {
+       "qswift": 17,
+       "qnumProfile": 6,
+       "qnum": 7
+      },
+      "selections": {
+       "user_settings_051.json": "qswift",
+       "user_settings_059.json": "qswift",
+       "user_settings_067.json": "qswift",
+       "user_settings_075.json": "qswift",
+       "user_settings_083.json": "qswift",
+       "user_settings_091.json": "qswift",
+       "account_preferences_051.json": "qswift",
+       "account_preferences_059.json": "qswift",
+       "account_preferences_067.json": "qswift",
+       "account_preferences_075.json": "qswift",
+       "account_preferences_083.json": "qswift",
+       "account_preferences_091.json": "qswift",
+       "settings_export_051.jsonl": "qswift",
+       "settings_export_059.jsonl": "qswift",
+       "settings_export_067.jsonl": "qswift",
+       "settings_export_075.jsonl": "qswift",
+       "settings_export_083.jsonl": "qnumProfile",
+       "settings_export_091.jsonl": "qswift",
+       "feature_flags_051.jsonl": "qnum",
+       "feature_flags_059.jsonl": "qnumProfile",
+       "feature_flags_067.jsonl": "qnum",
+       "feature_flags_075.jsonl": "qnum",
+       "feature_flags_083.jsonl": "qnum",
+       "feature_flags_091.jsonl": "qnum",
+       "settings_rows_051.csv": "qnumProfile",
+       "settings_rows_059.csv": "qnumProfile",
+       "settings_rows_067.csv": "qnumProfile",
+       "settings_rows_075.csv": "qnumProfile",
+       "settings_rows_083.csv": "qnum",
+       "settings_rows_091.csv": "qnum"
+      },
+      "profiles": [
+       "qnum"
+      ],
+      "subsetSearch": true,
+      "fellBackToProfileFree": false
+     },
+     "reductionPct": 92.08,
+     "vsZstdPct": 35.1,
+     "vsBrotli11Pct": 5.34,
+     "vsGzip9Pct": 21.36,
+     "bestSingleProduct": {
+      "key": "qnumProfile",
+      "net": 724622
+     }
+    },
+    "19": {
+     "candidates": {
+      "qstream": {
+       "bytes": 788592,
+       "profileBytes": 7098,
+       "net": 795690
+      },
+      "qnum": {
+       "bytes": 520712,
+       "profileBytes": 0,
+       "net": 520712
+      },
+      "qnumProfile": {
+       "bytes": 515492,
+       "profileBytes": 7509,
+       "net": 523001
+      }
+     },
+     "qai": {
+      "bytes": 520712,
+      "profileBytes": 0,
+      "net": 520712,
+      "wins": {
+       "qnum": 30
+      },
+      "selections": {
+       "user_settings_051.json": "qnum",
+       "user_settings_059.json": "qnum",
+       "user_settings_067.json": "qnum",
+       "user_settings_075.json": "qnum",
+       "user_settings_083.json": "qnum",
+       "user_settings_091.json": "qnum",
+       "account_preferences_051.json": "qnum",
+       "account_preferences_059.json": "qnum",
+       "account_preferences_067.json": "qnum",
+       "account_preferences_075.json": "qnum",
+       "account_preferences_083.json": "qnum",
+       "account_preferences_091.json": "qnum",
+       "settings_export_051.jsonl": "qnum",
+       "settings_export_059.jsonl": "qnum",
+       "settings_export_067.jsonl": "qnum",
+       "settings_export_075.jsonl": "qnum",
+       "settings_export_083.jsonl": "qnum",
+       "settings_export_091.jsonl": "qnum",
+       "feature_flags_051.jsonl": "qnum",
+       "feature_flags_059.jsonl": "qnum",
+       "feature_flags_067.jsonl": "qnum",
+       "feature_flags_075.jsonl": "qnum",
+       "feature_flags_083.jsonl": "qnum",
+       "feature_flags_091.jsonl": "qnum",
+       "settings_rows_051.csv": "qnum",
+       "settings_rows_059.csv": "qnum",
+       "settings_rows_067.csv": "qnum",
+       "settings_rows_075.csv": "qnum",
+       "settings_rows_083.csv": "qnum",
+       "settings_rows_091.csv": "qnum"
+      },
+      "profiles": [],
+      "subsetSearch": true,
+      "fellBackToProfileFree": true
+     },
+     "reductionPct": 94.3,
+     "vsZstdPct": 34.72,
+     "vsBrotli11Pct": 31.93,
+     "vsGzip9Pct": 43.45,
+     "bestSingleProduct": {
+      "key": "qnum",
+      "net": 520712
+     }
+    }
+   }
+  },
+  {
+   "id": "05",
+   "label": "Tool Calls & Results",
+   "testFiles": 30,
+   "trainFiles": 30,
+   "filesInUpload": 500,
+   "original": 14596866,
+   "baselines": {
+    "gzip-9": 907450,
+    "zstd-3": 1390848,
+    "zstd-19": 711564,
+    "brotli-11": 683578
+   },
+   "profileBytes": {
+    "zstd": 10318,
+    "qswift": 10321,
+    "qnum": 3383
+   },
+   "levels": {
+    "3": {
+     "candidates": {
+      "qswift": {
+       "bytes": 1261432,
+       "profileBytes": 0,
+       "net": 1261432
+      },
+      "qstream": {
+       "bytes": 1359701,
+       "profileBytes": 10318,
+       "net": 1370019
+      },
+      "qstreamQSwift": {
+       "bytes": 1254370,
+       "profileBytes": 10321,
+       "net": 1264691
+      },
+      "qnum": {
+       "bytes": 1215382,
+       "profileBytes": 0,
+       "net": 1215382
+      },
+      "qnumProfile": {
+       "bytes": 1180827,
+       "profileBytes": 3383,
+       "net": 1184210
+      }
+     },
+     "qai": {
+      "bytes": 1180827,
+      "profileBytes": 3383,
+      "net": 1184210,
+      "wins": {
+       "qnumProfile": 30
+      },
+      "selections": {
+       "tool_call_051.json": "qnumProfile",
+       "tool_call_059.json": "qnumProfile",
+       "tool_call_067.json": "qnumProfile",
+       "tool_call_075.json": "qnumProfile",
+       "tool_call_083.json": "qnumProfile",
+       "tool_call_091.json": "qnumProfile",
+       "agent_trace_051.json": "qnumProfile",
+       "agent_trace_059.json": "qnumProfile",
+       "agent_trace_067.json": "qnumProfile",
+       "agent_trace_075.json": "qnumProfile",
+       "agent_trace_083.json": "qnumProfile",
+       "agent_trace_091.json": "qnumProfile",
+       "tool_calls_051.jsonl": "qnumProfile",
+       "tool_calls_059.jsonl": "qnumProfile",
+       "tool_calls_067.jsonl": "qnumProfile",
+       "tool_calls_075.jsonl": "qnumProfile",
+       "tool_calls_083.jsonl": "qnumProfile",
+       "tool_calls_091.jsonl": "qnumProfile",
+       "agent_sessions_051.jsonl": "qnumProfile",
+       "agent_sessions_059.jsonl": "qnumProfile",
+       "agent_sessions_067.jsonl": "qnumProfile",
+       "agent_sessions_075.jsonl": "qnumProfile",
+       "agent_sessions_083.jsonl": "qnumProfile",
+       "agent_sessions_091.jsonl": "qnumProfile",
+       "tool_result_051.protobuf": "qnumProfile",
+       "tool_result_059.protobuf": "qnumProfile",
+       "tool_result_067.protobuf": "qnumProfile",
+       "tool_result_075.protobuf": "qnumProfile",
+       "tool_result_083.protobuf": "qnumProfile",
+       "tool_result_091.protobuf": "qnumProfile"
+      },
+      "profiles": [
+       "qnum"
+      ],
+      "subsetSearch": true,
+      "fellBackToProfileFree": false
+     },
+     "reductionPct": 91.89,
+     "vsZstdPct": 14.86,
+     "vsBrotli11Pct": -73.24,
+     "vsGzip9Pct": -30.5,
+     "bestSingleProduct": {
+      "key": "qnumProfile",
+      "net": 1184210
+     }
+    },
+    "19": {
+     "candidates": {
+      "qstream": {
+       "bytes": 696542,
+       "profileBytes": 10318,
+       "net": 706860
+      },
+      "qnum": {
+       "bytes": 624694,
+       "profileBytes": 0,
+       "net": 624694
+      },
+      "qnumProfile": {
+       "bytes": 608053,
+       "profileBytes": 3383,
+       "net": 611436
+      }
+     },
+     "qai": {
+      "bytes": 608053,
+      "profileBytes": 3383,
+      "net": 611436,
+      "wins": {
+       "qnumProfile": 30
+      },
+      "selections": {
+       "tool_call_051.json": "qnumProfile",
+       "tool_call_059.json": "qnumProfile",
+       "tool_call_067.json": "qnumProfile",
+       "tool_call_075.json": "qnumProfile",
+       "tool_call_083.json": "qnumProfile",
+       "tool_call_091.json": "qnumProfile",
+       "agent_trace_051.json": "qnumProfile",
+       "agent_trace_059.json": "qnumProfile",
+       "agent_trace_067.json": "qnumProfile",
+       "agent_trace_075.json": "qnumProfile",
+       "agent_trace_083.json": "qnumProfile",
+       "agent_trace_091.json": "qnumProfile",
+       "tool_calls_051.jsonl": "qnumProfile",
+       "tool_calls_059.jsonl": "qnumProfile",
+       "tool_calls_067.jsonl": "qnumProfile",
+       "tool_calls_075.jsonl": "qnumProfile",
+       "tool_calls_083.jsonl": "qnumProfile",
+       "tool_calls_091.jsonl": "qnumProfile",
+       "agent_sessions_051.jsonl": "qnumProfile",
+       "agent_sessions_059.jsonl": "qnumProfile",
+       "agent_sessions_067.jsonl": "qnumProfile",
+       "agent_sessions_075.jsonl": "qnumProfile",
+       "agent_sessions_083.jsonl": "qnumProfile",
+       "agent_sessions_091.jsonl": "qnumProfile",
+       "tool_result_051.protobuf": "qnumProfile",
+       "tool_result_059.protobuf": "qnumProfile",
+       "tool_result_067.protobuf": "qnumProfile",
+       "tool_result_075.protobuf": "qnumProfile",
+       "tool_result_083.protobuf": "qnumProfile",
+       "tool_result_091.protobuf": "qnumProfile"
+      },
+      "profiles": [
+       "qnum"
+      ],
+      "subsetSearch": true,
+      "fellBackToProfileFree": false
+     },
+     "reductionPct": 95.81,
+     "vsZstdPct": 14.07,
+     "vsBrotli11Pct": 10.55,
+     "vsGzip9Pct": 32.62,
+     "bestSingleProduct": {
+      "key": "qnumProfile",
+      "net": 611436
+     }
+    }
+   }
+  },
+  {
+   "id": "06",
+   "label": "Conversation Metadata",
+   "testFiles": 30,
+   "trainFiles": 30,
+   "filesInUpload": 500,
+   "original": 26886202,
+   "baselines": {
+    "gzip-9": 4620202,
+    "zstd-3": 4837400,
+    "zstd-19": 3565180,
+    "brotli-11": 3424372
+   },
+   "profileBytes": {
+    "zstd": 14266,
+    "qswift": 14270,
+    "qnum": 2018
+   },
+   "levels": {
+    "3": {
+     "candidates": {
+      "qswift": {
+       "bytes": 4130716,
+       "profileBytes": 0,
+       "net": 4130716
+      },
+      "qstream": {
+       "bytes": 4824956,
+       "profileBytes": 14266,
+       "net": 4839222
+      },
+      "qstreamQSwift": {
+       "bytes": 4130447,
+       "profileBytes": 14270,
+       "net": 4144717
+      },
+      "qnum": {
+       "bytes": 3768912,
+       "profileBytes": 0,
+       "net": 3768912
+      },
+      "qnumProfile": {
+       "bytes": 3768470,
+       "profileBytes": 2018,
+       "net": 3770488
+      }
+     },
+     "qai": {
+      "bytes": 3768912,
+      "profileBytes": 0,
+      "net": 3768912,
+      "wins": {
+       "qswift": 6,
+       "qnum": 24
+      },
+      "selections": {
+       "metadata_051.json": "qswift",
+       "metadata_059.json": "qswift",
+       "metadata_067.json": "qswift",
+       "metadata_075.json": "qswift",
+       "metadata_083.json": "qswift",
+       "metadata_091.json": "qswift",
+       "metadata_export_051.jsonl": "qnum",
+       "metadata_export_059.jsonl": "qnum",
+       "metadata_export_067.jsonl": "qnum",
+       "metadata_export_075.jsonl": "qnum",
+       "metadata_export_083.jsonl": "qnum",
+       "metadata_export_091.jsonl": "qnum",
+       "metadata_table_051.csv": "qnum",
+       "metadata_table_059.csv": "qnum",
+       "metadata_table_067.csv": "qnum",
+       "metadata_table_075.csv": "qnum",
+       "metadata_table_083.csv": "qnum",
+       "metadata_table_091.csv": "qnum",
+       "metadata_dump_051.sql": "qnum",
+       "metadata_dump_059.sql": "qnum",
+       "metadata_dump_067.sql": "qnum",
+       "metadata_dump_075.sql": "qnum",
+       "metadata_dump_083.sql": "qnum",
+       "metadata_dump_091.sql": "qnum",
+       "metadata_large_051.jsonl": "qnum",
+       "metadata_large_059.jsonl": "qnum",
+       "metadata_large_067.jsonl": "qnum",
+       "metadata_large_075.jsonl": "qnum",
+       "metadata_large_083.jsonl": "qnum",
+       "metadata_large_091.jsonl": "qnum"
+      },
+      "profiles": [],
+      "subsetSearch": true,
+      "fellBackToProfileFree": true
+     },
+     "reductionPct": 85.98,
+     "vsZstdPct": 22.09,
+     "vsBrotli11Pct": -10.06,
+     "vsGzip9Pct": 18.43,
+     "bestSingleProduct": {
+      "key": "qnum",
+      "net": 3768912
+     }
+    },
+    "19": {
+     "candidates": {
+      "qstream": {
+       "bytes": 3509740,
+       "profileBytes": 14266,
+       "net": 3524006
+      },
+      "qnum": {
+       "bytes": 2884828,
+       "profileBytes": 0,
+       "net": 2884828
+      },
+      "qnumProfile": {
+       "bytes": 2882737,
+       "profileBytes": 2018,
+       "net": 2884755
+      }
+     },
+     "qai": {
+      "bytes": 2882737,
+      "profileBytes": 2018,
+      "net": 2884755,
+      "wins": {
+       "qnum": 7,
+       "qnumProfile": 23
+      },
+      "selections": {
+       "metadata_051.json": "qnum",
+       "metadata_059.json": "qnum",
+       "metadata_067.json": "qnum",
+       "metadata_075.json": "qnum",
+       "metadata_083.json": "qnum",
+       "metadata_091.json": "qnum",
+       "metadata_export_051.jsonl": "qnumProfile",
+       "metadata_export_059.jsonl": "qnumProfile",
+       "metadata_export_067.jsonl": "qnumProfile",
+       "metadata_export_075.jsonl": "qnumProfile",
+       "metadata_export_083.jsonl": "qnumProfile",
+       "metadata_export_091.jsonl": "qnumProfile",
+       "metadata_table_051.csv": "qnumProfile",
+       "metadata_table_059.csv": "qnum",
+       "metadata_table_067.csv": "qnumProfile",
+       "metadata_table_075.csv": "qnumProfile",
+       "metadata_table_083.csv": "qnumProfile",
+       "metadata_table_091.csv": "qnumProfile",
+       "metadata_dump_051.sql": "qnumProfile",
+       "metadata_dump_059.sql": "qnumProfile",
+       "metadata_dump_067.sql": "qnumProfile",
+       "metadata_dump_075.sql": "qnumProfile",
+       "metadata_dump_083.sql": "qnumProfile",
+       "metadata_dump_091.sql": "qnumProfile",
+       "metadata_large_051.jsonl": "qnumProfile",
+       "metadata_large_059.jsonl": "qnumProfile",
+       "metadata_large_067.jsonl": "qnumProfile",
+       "metadata_large_075.jsonl": "qnumProfile",
+       "metadata_large_083.jsonl": "qnumProfile",
+       "metadata_large_091.jsonl": "qnumProfile"
+      },
+      "profiles": [
+       "qnum"
+      ],
+      "subsetSearch": true,
+      "fellBackToProfileFree": false
+     },
+     "reductionPct": 89.27,
+     "vsZstdPct": 19.09,
+     "vsBrotli11Pct": 15.76,
+     "vsGzip9Pct": 37.56,
+     "bestSingleProduct": {
+      "key": "qnumProfile",
+      "net": 2884755
+     }
+    }
+   }
+  },
+  {
+   "id": "07",
+   "label": "Usage & Billing",
+   "testFiles": 30,
+   "trainFiles": 30,
+   "filesInUpload": 500,
+   "original": 29691293,
+   "baselines": {
+    "gzip-9": 3548471,
+    "zstd-3": 3601463,
+    "zstd-19": 2641916,
+    "brotli-11": 2463320
+   },
+   "profileBytes": {
+    "zstd": 5389,
+    "qswift": 5393,
+    "qnum": 3386
+   },
+   "levels": {
+    "3": {
+     "candidates": {
+      "qswift": {
+       "bytes": 2262389,
+       "profileBytes": 0,
+       "net": 2262389
+      },
+      "qstream": {
+       "bytes": 3458703,
+       "profileBytes": 5389,
+       "net": 3464092
+      },
+      "qstreamQSwift": {
+       "bytes": 2262289,
+       "profileBytes": 5393,
+       "net": 2267682
+      },
+      "qnum": {
+       "bytes": 1343203,
+       "profileBytes": 0,
+       "net": 1343203
+      },
+      "qnumProfile": {
+       "bytes": 1296493,
+       "profileBytes": 3386,
+       "net": 1299879
+      }
+     },
+     "qai": {
+      "bytes": 1296493,
+      "profileBytes": 3386,
+      "net": 1299879,
+      "wins": {
+       "qswift": 6,
+       "qnumProfile": 24
+      },
+      "selections": {
+       "01_usage_event_051.json": "qswift",
+       "01_usage_event_059.json": "qswift",
+       "01_usage_event_067.json": "qswift",
+       "01_usage_event_075.json": "qswift",
+       "01_usage_event_083.json": "qswift",
+       "01_usage_event_091.json": "qswift",
+       "02_daily_usage_051.jsonl": "qnumProfile",
+       "02_daily_usage_059.jsonl": "qnumProfile",
+       "02_daily_usage_067.jsonl": "qnumProfile",
+       "02_daily_usage_075.jsonl": "qnumProfile",
+       "02_daily_usage_083.jsonl": "qnumProfile",
+       "02_daily_usage_091.jsonl": "qnumProfile",
+       "03_monthly_billing_051.csv": "qnumProfile",
+       "03_monthly_billing_059.csv": "qnumProfile",
+       "03_monthly_billing_067.csv": "qnumProfile",
+       "03_monthly_billing_075.csv": "qnumProfile",
+       "03_monthly_billing_083.csv": "qnumProfile",
+       "03_monthly_billing_091.csv": "qnumProfile",
+       "04_billing_events_051.jsonl": "qnumProfile",
+       "04_billing_events_059.jsonl": "qnumProfile",
+       "04_billing_events_067.jsonl": "qnumProfile",
+       "04_billing_events_075.jsonl": "qnumProfile",
+       "04_billing_events_083.jsonl": "qnumProfile",
+       "04_billing_events_091.jsonl": "qnumProfile",
+       "05_invoices_051.sql": "qnumProfile",
+       "05_invoices_059.sql": "qnumProfile",
+       "05_invoices_067.sql": "qnumProfile",
+       "05_invoices_075.sql": "qnumProfile",
+       "05_invoices_083.sql": "qnumProfile",
+       "05_invoices_091.sql": "qnumProfile"
+      },
+      "profiles": [
+       "qnum"
+      ],
+      "subsetSearch": true,
+      "fellBackToProfileFree": false
+     },
+     "reductionPct": 95.62,
+     "vsZstdPct": 63.91,
+     "vsBrotli11Pct": 47.23,
+     "vsGzip9Pct": 63.37,
+     "bestSingleProduct": {
+      "key": "qnumProfile",
+      "net": 1299879
+     }
+    },
+    "19": {
+     "candidates": {
+      "qstream": {
+       "bytes": 2560354,
+       "profileBytes": 5389,
+       "net": 2565743
+      },
+      "qnum": {
+       "bytes": 1056104,
+       "profileBytes": 0,
+       "net": 1056104
+      },
+      "qnumProfile": {
+       "bytes": 1051745,
+       "profileBytes": 3386,
+       "net": 1055131
+      }
+     },
+     "qai": {
+      "bytes": 1051745,
+      "profileBytes": 3386,
+      "net": 1055131,
+      "wins": {
+       "qnum": 8,
+       "qnumProfile": 22
+      },
+      "selections": {
+       "01_usage_event_051.json": "qnum",
+       "01_usage_event_059.json": "qnum",
+       "01_usage_event_067.json": "qnum",
+       "01_usage_event_075.json": "qnum",
+       "01_usage_event_083.json": "qnum",
+       "01_usage_event_091.json": "qnum",
+       "02_daily_usage_051.jsonl": "qnumProfile",
+       "02_daily_usage_059.jsonl": "qnumProfile",
+       "02_daily_usage_067.jsonl": "qnumProfile",
+       "02_daily_usage_075.jsonl": "qnumProfile",
+       "02_daily_usage_083.jsonl": "qnumProfile",
+       "02_daily_usage_091.jsonl": "qnumProfile",
+       "03_monthly_billing_051.csv": "qnumProfile",
+       "03_monthly_billing_059.csv": "qnumProfile",
+       "03_monthly_billing_067.csv": "qnum",
+       "03_monthly_billing_075.csv": "qnumProfile",
+       "03_monthly_billing_083.csv": "qnum",
+       "03_monthly_billing_091.csv": "qnumProfile",
+       "04_billing_events_051.jsonl": "qnumProfile",
+       "04_billing_events_059.jsonl": "qnumProfile",
+       "04_billing_events_067.jsonl": "qnumProfile",
+       "04_billing_events_075.jsonl": "qnumProfile",
+       "04_billing_events_083.jsonl": "qnumProfile",
+       "04_billing_events_091.jsonl": "qnumProfile",
+       "05_invoices_051.sql": "qnumProfile",
+       "05_invoices_059.sql": "qnumProfile",
+       "05_invoices_067.sql": "qnumProfile",
+       "05_invoices_075.sql": "qnumProfile",
+       "05_invoices_083.sql": "qnumProfile",
+       "05_invoices_091.sql": "qnumProfile"
+      },
+      "profiles": [
+       "qnum"
+      ],
+      "subsetSearch": true,
+      "fellBackToProfileFree": false
+     },
+     "reductionPct": 96.45,
+     "vsZstdPct": 60.06,
+     "vsBrotli11Pct": 57.17,
+     "vsGzip9Pct": 70.27,
+     "bestSingleProduct": {
+      "key": "qnumProfile",
+      "net": 1055131
+     }
+    }
+   }
+  }
+ ],
+ "totals": {
+  "3": {
+   "original": 143851534,
+   "qai": 11899597,
+   "zstd": 16348817,
+   "brotli11": 10502225,
+   "reductionPct": 91.73,
+   "vsZstdPct": 27.21,
+   "vsBrotli11Pct": -13.31
+  },
+  "19": {
+   "original": 143851534,
+   "qai": 8048101,
+   "zstd": 10998816,
+   "brotli11": 10502225,
+   "reductionPct": 94.41,
+   "vsZstdPct": 26.83,
+   "vsBrotli11Pct": 23.37
+  }
+ },
+ "testFiles": 210
+}
