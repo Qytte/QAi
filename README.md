@@ -49,14 +49,6 @@ small JSON records → QStream + profile; long free text → gains are small (QS
 - `json/qai-results-v1.json` — original frozen run, preserved unchanged for historical comparison.
 - `SHA256SUMS.txt` — checksums for all public release files (excluding the checksum list itself).
 
-## Limits
-- Dense tier compares QStream and QNum candidates; QSwift Maximus was not run in this harness.
-- Timings come from the TypeScript/Node harness on a shared sandbox, not native SDK speeds.
-- Decode time is blank in the CSV when batch optimisation chose a method other than the timed provisional winner; restoration was still verified. These timings do not measure the full tournament or batch selection.
-- Folder rows are independent folder-sized batches, each paying its own profiles; they are not additive to whole-dataset totals.
-- Only the listed QStream/Qompress Zstandard and QSwift integrations were measured, not every Qompress compressor family. Profiles are pooled per dataset; per-schema training and larger batches remain future experiments.
-- Results are for these sampled datasets; model weights and embeddings were not tested. Your data may differ.
-
 ## Add your own benchmark
 Put your files in folders by type, keep training and test files separate, compress each test file with your
 current compressor and record original and compressed bytes in the same columns as `csv/qai-files.csv`.
